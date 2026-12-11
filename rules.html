@@ -120,31 +120,54 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Recreational Drone Rules in Plain Language",
-  "description": "Recreational drone rules in plain language: the FAA recreational exception, the TRUST safety test, drone registration and Remote ID, the 400 foot limit, LAANC approval near Omaha and Wichita airports, and visual line of sight for FPV flying in Nebraska and Kansas.",
-  "url": "https://fpv.brockbrown.org/rules.html",
-  "mainEntityOfPage": "https://fpv.brockbrown.org/rules.html",
-  "author": {
-    "@type": "Person",
-    "name": "Brock Brown",
-    "url": "https://fpv.brockbrown.org/",
-    "sameAs": [
-      "https://www.youtube.com/@DayOneJourneys",
-      "https://www.instagram.com/brockbrownorg"
-    ]
-  },
-  "publisher": {
-    "@type": "Person",
-    "name": "Brock Brown",
-    "url": "https://fpv.brockbrown.org/",
-    "sameAs": [
-      "https://www.youtube.com/@DayOneJourneys",
-      "https://www.instagram.com/brockbrownorg"
-    ]
-  },
-  "datePublished": "2026-11-03",
-  "dateModified": "2026-12-11"
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Recreational Drone Rules in Plain Language",
+      "description": "Recreational drone rules in plain language: the FAA recreational exception, the TRUST safety test, drone registration and Remote ID, the 400 foot limit, LAANC approval near Omaha and Wichita airports, and visual line of sight for FPV flying in Nebraska and Kansas.",
+      "url": "https://fpv.brockbrown.org/rules.html",
+      "mainEntityOfPage": "https://fpv.brockbrown.org/rules.html",
+      "author": {
+        "@id": "https://brockbrown.org/#brock"
+      },
+      "publisher": {
+        "@id": "https://dayonejourneys.com/#org"
+      },
+      "datePublished": "2026-11-03",
+      "dateModified": "2026-12-11"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://brockbrown.org/#brock",
+      "name": "Brock Brown",
+      "url": "https://brockbrown.org/",
+      "description": "Brock Brown is a knowledge management leader and the creator behind DayOneJourneys, home of his FPV films, his writing, and DayLink, the app that puts an FPV simulator inside DJI Goggles 3.",
+      "sameAs": [
+        "https://dayonejourneys.com/",
+        "https://getdaylink.com/",
+        "https://fpv.brockbrown.org/",
+        "https://www.youtube.com/@DayOneJourneys",
+        "https://github.com/dayonejourneys",
+        "https://www.linkedin.com/in/brockbrownorg"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://dayonejourneys.com/#org",
+      "name": "DayOneJourneys",
+      "url": "https://dayonejourneys.com/",
+      "description": "Brock Brown is a knowledge management leader and the creator behind DayOneJourneys, home of his FPV films, his writing, and DayLink, the app that puts an FPV simulator inside DJI Goggles 3.",
+      "founder": {
+        "@id": "https://brockbrown.org/#brock"
+      },
+      "sameAs": [
+        "https://getdaylink.com/",
+        "https://brockbrown.org/",
+        "https://www.youtube.com/@DayOneJourneys",
+        "https://github.com/dayonejourneys"
+      ]
+    }
+  ]
 }
 </script>
 </head>
